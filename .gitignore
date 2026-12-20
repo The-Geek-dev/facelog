@@ -22,3 +22,37 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Build output
+build/
+
+# Environment files (keep the example)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Local data: SQLite database and enrolled face images (personal data)
+attendance.db
+*.db
+*.sqlite3
+student_faces/*
+!student_faces/.gitkeep
+!student_faces/README.md
+
+# DeepFace / TensorFlow caches
+.deepface/
+
+# OS / IDE junk
+Thumbs.db
+desktop.ini
+*.swp
